@@ -41,7 +41,7 @@
   "devDependencies": {
     "@prettier/plugin-php": "0.26.0",
     "concurrently": "^10.0.7",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "prettier-plugin-package": "2.0.0"
   },
   "directories": {
