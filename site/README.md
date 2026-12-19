@@ -1,0 +1,15 @@
+# TwitterOAuth
+
+Documentation site for the TwitterOAuth PHP library.
+
+## Development
+
+1. Install npm packages.
+   ```console
+   npm ci
+   ```
+1. Start the development server.
+   ```console
+   npm start
+   ```
+1. Visit [http://localhost:8080/](http://localhost:8080/).

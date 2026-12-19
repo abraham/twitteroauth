@@ -1,0 +1,44 @@
+{
+  "name": "twitteroauth-com",
+  "version": "0.0.0",
+  "description": "Documentation site for the TwitterOAuth PHP library.",
+  "type": "module",
+  "scripts": {
+    "build": "eleventy",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "start": "eleventy --serve"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abraham/twitteroauth-com.git"
+  },
+  "keywords": [
+    "twitter",
+    "api",
+    "oauth",
+    "demo",
+    "rest",
+    "social"
+  ],
+  "author": "Abraham Williams <abraham@abrah.am>",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/abraham/twitteroauth-com/issues"
+  },
+  "homepage": "https://twitteroauth.com",
+  "private": true,
+  "engines": {
+    "node": "26"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "3.1.8",
+    "prettier": "3.10.3"
+  },
+  "dependencies": {
+    "@webcomponents/webcomponentsjs": "2.8.1",
+    "bootstrap": "5.3.9",
+    "twitter-status": "0.7.0",
+    "twitter-user": "0.3.0"
+  }
+}
