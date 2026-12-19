@@ -4,8 +4,9 @@ Documentation site for the TwitterOAuth PHP library.
 
 ## Development
 
-1. Install npm packages.
+1. Install npm packages from the `site/` directory.
    ```console
+   cd site
    npm ci
    ```
 1. Start the development server.
