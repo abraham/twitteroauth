@@ -14,3 +14,5 @@ Documentation site for the TwitterOAuth PHP library.
    npm start
    ```
 1. Visit [http://localhost:8080/](http://localhost:8080/).
+
+Pages are Markdown files in `src/`. Fenced code blocks with a language (for example ` ```php `) are syntax highlighted with Prism.

@@ -10,6 +10,12 @@
         "trailingCommaPHP": true,
         "braceStyle": "per-cs"
       }
+    },
+    {
+      "files": "site/src/**/*.md",
+      "options": {
+        "embeddedLanguageFormatting": "off"
+      }
     }
   ]
 }

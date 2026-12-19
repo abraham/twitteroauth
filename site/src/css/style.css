@@ -9,9 +9,36 @@ body {
   text-align: center;
 }
 
-pre {
+pre,
+pre[class*='language-'] {
   background-color: var(--bs-tertiary-bg);
   border: 1px solid var(--bs-border-color);
   border-radius: var(--bs-border-radius);
   padding: 0.75rem 1rem;
+  margin: 0 0 1rem;
+  font-size: 0.875em;
+}
+
+code[class*='language-'],
+pre[class*='language-'] {
+  font-family: var(--bs-font-monospace);
+  text-shadow: none;
+}
+
+pre code[class*='language-'] {
+  font-size: inherit;
+}
+
+.token.operator,
+.token.entity,
+.token.url {
+  background: none;
+}
+
+summary.btn {
+  list-style: none;
+}
+
+summary.btn::-webkit-details-marker {
+  display: none;
 }
