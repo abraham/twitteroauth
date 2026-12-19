@@ -5,13 +5,12 @@
   "type": "module",
   "scripts": {
     "build": "eleventy",
-    "format": "prettier --write .",
-    "format:check": "prettier --check .",
     "start": "eleventy --serve"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/abraham/twitteroauth-com.git"
+    "url": "git+https://github.com/abraham/twitteroauth.git",
+    "directory": "site"
   },
   "keywords": [
     "twitter",
@@ -24,7 +23,7 @@
   "author": "Abraham Williams <abraham@abrah.am>",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/abraham/twitteroauth-com/issues"
+    "url": "https://github.com/abraham/twitteroauth/issues"
   },
   "homepage": "https://twitteroauth.com",
   "private": true,
@@ -32,8 +31,7 @@
     "node": "26"
   },
   "devDependencies": {
-    "@11ty/eleventy": "3.1.8",
-    "prettier": "3.10.3"
+    "@11ty/eleventy": "3.1.8"
   },
   "dependencies": {
     "@webcomponents/webcomponentsjs": "2.8.1",

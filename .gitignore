@@ -3,3 +3,4 @@ vendor
 env
 *.cache
 node_modules
+site/_site
