@@ -47,10 +47,8 @@ Versions [listed](https://www.php.net/supported-versions.php) as "active support
 
 <ul class="list-group mb-3">
   <li class="list-group-item">
-    <a href="https://www.php.net/manual/en/book.openssl.php">OpenSSL</a>
-  </li>
-  <li class="list-group-item">
-    <a href="https://www.php.net/manual/en/book.curl.php">cURL</a>
+    <a href="https://www.php.net/manual/en/book.curl.php">cURL</a> extension
+    with SSL support
   </li>
 </ul>
 
