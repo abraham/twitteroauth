@@ -38,9 +38,25 @@ jobs:
       - run: composer validate --no-interaction --strict
       - run: composer install --no-interaction --prefer-dist
       - run: npm test
+  site:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: site
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7.2.0
+        with:
+          node-version-file: site/package.json
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+      - run: npm ci
+      - run: npm run build
   ci-required:
     if: ${{ !cancelled() }}
-    needs: [lint, test]
+    needs: [lint, test, site]
     runs-on: ubuntu-latest
     permissions: {}
     steps:

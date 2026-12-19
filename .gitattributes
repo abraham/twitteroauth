@@ -12,3 +12,4 @@
 /rector.php export-ignore
 /tests export-ignore
 /.github export-ignore
+/site export-ignore
