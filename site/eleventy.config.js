@@ -1,7 +1,12 @@
+import syntaxHighlight from '@11ty/eleventy-plugin-syntaxhighlight';
+
 export default function (eleventyConfig) {
+  eleventyConfig.addPlugin(syntaxHighlight);
   eleventyConfig.addPassthroughCopy('src/css');
   eleventyConfig.addPassthroughCopy('src/images');
   eleventyConfig.addPassthroughCopy({
+    'node_modules/prismjs/themes/prism.min.css':
+      'vendor/prismjs/themes/prism.min.css',
     'node_modules/bootstrap/dist/css/bootstrap.min.css':
       'vendor/bootstrap/css/bootstrap.min.css',
     'node_modules/bootstrap/dist/css/bootstrap.min.css.map':

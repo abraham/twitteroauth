@@ -31,11 +31,13 @@
     "node": "26"
   },
   "devDependencies": {
-    "@11ty/eleventy": "3.1.8"
+    "@11ty/eleventy": "3.1.8",
+    "@11ty/eleventy-plugin-syntaxhighlight": "5.0.2"
   },
   "dependencies": {
     "@webcomponents/webcomponentsjs": "2.8.1",
     "bootstrap": "5.3.9",
+    "prismjs": "1.30.0",
     "twitter-status": "0.7.0",
     "twitter-user": "0.3.0"
   }
