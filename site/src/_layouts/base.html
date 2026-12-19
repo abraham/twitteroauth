@@ -7,15 +7,14 @@ description: The most popular PHP library for use with the Twitter OAuth REST AP
 <html lang="en" itemscope itemtype="https://schema.org/SoftwareSourceCode">
   <head>
     <meta charset="utf-8" />
+    {%- assign pageUrl = page.url | replace: '.html', '' | prepend: site.url %}
+    {%- assign imageUrl = site.url | append: '/images/twitter-logo-blue.png' %}
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <title>{{ title }}</title>
     <meta name="description" content="{{ description }}" />
-    <meta name="author" content="Abraham Williams" />
-    <link
-      rel="canonical"
-      href="https://twitteroauth.com{{ page.url | replace: '.html', '' }}"
-    />
+    <meta name="author" content="{{ site.author.name }}" />
+    <link rel="canonical" href="{{ pageUrl }}" />
 
     <meta name="theme-color" content="#e7e7e7" />
     <link
@@ -27,39 +26,21 @@ description: The most popular PHP library for use with the Twitter OAuth REST AP
 
     <meta property="og:type" content="website" />
     <meta property="og:title" content="{{ title }}" />
-    <meta
-      property="og:image"
-      content="https://twitteroauth.com/images/twitter-logo-blue.png"
-    />
-    <meta
-      property="og:url"
-      content="https://twitteroauth.com{{ page.url | replace: '.html', '' }}"
-    />
+    <meta property="og:image" content="{{ imageUrl }}" />
+    <meta property="og:url" content="{{ pageUrl }}" />
     <meta property="og:description" content="{{ description }}" />
 
     <meta itemprop="name" content="TwitterOAuth PHP Library" />
     <meta itemprop="description" content="{{ description }}" />
-    <meta
-      itemprop="image"
-      content="https://twitteroauth.com/images/twitter-logo-blue.png"
-    />
-    <meta
-      itemprop="codeRepository"
-      content="https://github.com/abraham/twitteroauth"
-    />
+    <meta itemprop="image" content="{{ imageUrl }}" />
+    <meta itemprop="codeRepository" content="{{ site.repo }}" />
 
     <meta name="twitter:card" content="summary" />
     <meta name="twitter:site" content="@abraham" />
     <meta name="twitter:title" content="{{ title }}" />
     <meta name="twitter:description" content="{{ description }}" />
-    <meta
-      name="twitter:image"
-      content="https://twitteroauth.com/images/twitter-logo-blue.png"
-    />
-    <meta
-      name="twitter:url"
-      content="https://twitteroauth.com{{ page.url | replace: '.html', '' }}"
-    />
+    <meta name="twitter:image" content="{{ imageUrl }}" />
+    <meta name="twitter:url" content="{{ pageUrl }}" />
 
     <link rel="stylesheet" href="/vendor/bootstrap/css/bootstrap.min.css" />
     <link href="/css/style.css" rel="stylesheet" />
@@ -93,23 +74,17 @@ description: The most popular PHP library for use with the Twitter OAuth REST AP
               >
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="https://github.com/abraham/twitteroauth"
-                >Source</a
-              >
+              <a class="nav-link" href="{{ site.repo }}">Source</a>
             </li>
             <li class="nav-item">
-              <a
-                class="nav-link"
-                href="https://github.com/abraham/twitteroauth/actions"
+              <a class="nav-link" href="{{ site.repo }}/actions"
                 ><img
-                  src="https://github.com/abraham/twitteroauth/actions/workflows/ci.yaml/badge.svg"
+                  src="{{ site.repo }}/actions/workflows/ci.yaml/badge.svg"
                   alt="CI status"
               /></a>
             </li>
             <li class="nav-item">
-              <a
-                class="nav-link"
-                href="https://github.com/abraham/twitteroauth/issues"
+              <a class="nav-link" href="{{ site.repo }}/issues"
                 ><img
                   src="https://img.shields.io/github/issues/abraham/twitteroauth.svg"
                   alt="GitHub issues"
@@ -133,7 +108,7 @@ description: The most popular PHP library for use with the Twitter OAuth REST AP
     <main id="main-content" class="container py-4">
       <a
         class="float-end ms-3 link-secondary"
-        href="https://github.com/abraham/twitteroauth/blob/main/site/{{ page.inputPath | remove_first: './' }}"
+        href="{{ site.repo }}/blob/main/site/{{ page.inputPath | remove_first: './' }}"
         aria-label="Edit this page on GitHub"
         title="Edit this page on GitHub"
         >{% include "edit-icon.html" %}</a
@@ -144,8 +119,9 @@ description: The most popular PHP library for use with the Twitter OAuth REST AP
     <footer class="footer mt-auto py-3 bg-body-tertiary border-top">
       <div class="container">
         <p class="text-body-secondary mb-0">
-          Built by <a href="https://abrah.am">Abraham Williams</a> for use with
-          the <a href="https://developer.twitter.com">Twitter API</a>.
+          Built by
+          <a href="{{ site.author.url }}">{{ site.author.name }}</a> for use
+          with the <a href="https://developer.twitter.com">Twitter API</a>.
           TwitterOAuth is not affiliated with Twitter, Inc.
         </p>
       </div>
