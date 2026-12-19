@@ -26,6 +26,7 @@
     "lint:phpcs": "./vendor/bin/phpcs src tests --standard=PSR12",
     "lint:rector": "vendor/bin/rector process --dry-run",
     "postinstall": "composer install --no-interaction",
+    "start": "npm start --prefix site",
     "test": "./vendor/bin/phpunit"
   },
   "keywords": [

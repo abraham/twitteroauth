@@ -1,5 +1,3 @@
-vendor
 package-lock.json
 composer.lock
 tests/fixtures
-site/_site
