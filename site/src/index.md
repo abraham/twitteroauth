@@ -56,7 +56,7 @@ Versions [listed](https://www.php.net/supported-versions.php) as "active support
 
 ## Authorization flow
 
-This site is a working example. [![Sign in with Twitter](/images/sign-in-with-twitter-link.png 'Sign in with Twitter')](/redirect) to see the flow.
+This site is a working example. [![Sign in with Twitter](/images/sign-in-with-twitter-link.png 'Sign in with Twitter')](/redirect/) to see the flow.
 
 ## Usage
 

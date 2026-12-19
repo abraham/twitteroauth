@@ -2,7 +2,6 @@
 title: TwitterOAuth Redirect
 description: Start the TwitterOAuth authorization flow by generating a request token and building the authorize URL.
 layout: base
-permalink: redirect.html
 ---
 
 # Starting authorization
@@ -78,5 +77,5 @@ https://api.x.com/oauth/authorize?oauth_token=Z6eEdO8MOmk394WozF5oKyuAv855l4Mlqo
 Redirect the user to Twitter where they will authorize your application to access their account and be redirected back to the `OAUTH_CALLBACK` URL.
 
 <p>
-  <a class="btn btn-primary" href="/callback">Next step: callback</a>
+  <a class="btn btn-primary" href="/callback/">Next step: callback</a>
 </p>

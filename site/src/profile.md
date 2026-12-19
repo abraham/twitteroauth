@@ -2,7 +2,6 @@
 title: TwitterOAuth Profile
 description: Make authenticated Twitter API requests with TwitterOAuth to fetch user profile details.
 layout: base
-permalink: profile.html
 webComponents: true
 ---
 

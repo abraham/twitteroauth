@@ -2,7 +2,6 @@
 title: TwitterOAuth Callback
 description: Handle the TwitterOAuth OAuth callback and exchange the request token for an access token.
 layout: base
-permalink: callback.html
 ---
 
 # Finish authorization
@@ -90,7 +89,7 @@ $_SESSION['access_token'] = $access_token;
 You now know the user's identity and can start interacting with their Twitter account.
 
 <p>
-  <a class="btn btn-primary" href="/profile"
+  <a class="btn btn-primary" href="/profile/"
     >Next step: get your profile data</a
   >
 </p>
