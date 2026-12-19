@@ -130,7 +130,16 @@ description: The most popular PHP library for use with the Twitter OAuth REST AP
       </div>
     </nav>
 
-    <main id="main-content" class="container py-4">{{ content }}</main>
+    <main id="main-content" class="container py-4">
+      <a
+        class="float-end ms-3 link-secondary"
+        href="https://github.com/abraham/twitteroauth/blob/main/site/{{ page.inputPath | remove_first: './' }}"
+        aria-label="Edit this page on GitHub"
+        title="Edit this page on GitHub"
+        >{% include "edit-icon.html" %}</a
+      >
+      {{ content }}
+    </main>
 
     <footer class="footer mt-auto py-3 bg-body-tertiary border-top">
       <div class="container">
