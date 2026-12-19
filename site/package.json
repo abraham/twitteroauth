@@ -35,7 +35,6 @@
     "@11ty/eleventy-plugin-syntaxhighlight": "5.0.2"
   },
   "dependencies": {
-    "@webcomponents/webcomponentsjs": "2.8.1",
     "bootstrap": "5.3.9",
     "prismjs": "1.30.0",
     "twitter-status": "0.7.0",
