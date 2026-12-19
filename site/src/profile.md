@@ -38,24 +38,14 @@ $user = $connection->get('users/me', ['user.fields' => 'created_at,description,p
 <p class="fw-semibold mb-2">
   Response <span class="badge text-bg-warning">Cached</span>
 </p>
-<button
-  class="btn btn-outline-secondary mb-3"
-  type="button"
-  data-bs-toggle="collapse"
-  data-bs-target="#profile-response"
-  aria-expanded="false"
-  aria-controls="profile-response"
->
-  View response
-</button>
-
-<div class="collapse" id="profile-response">
+<details>
+<summary class="btn btn-outline-secondary mb-3">View response</summary>
 
 ```json
 {{ me | json: 2 }}
 ```
 
-</div>
+</details>
 
 You now have the authenticated user's Twitter account details.
 

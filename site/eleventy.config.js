@@ -11,10 +11,6 @@ export default function (eleventyConfig) {
       'vendor/bootstrap/css/bootstrap.min.css',
     'node_modules/bootstrap/dist/css/bootstrap.min.css.map':
       'vendor/bootstrap/css/bootstrap.min.css.map',
-    'node_modules/bootstrap/dist/js/bootstrap.bundle.min.js':
-      'vendor/bootstrap/js/bootstrap.bundle.min.js',
-    'node_modules/bootstrap/dist/js/bootstrap.bundle.min.js.map':
-      'vendor/bootstrap/js/bootstrap.bundle.min.js.map',
     'node_modules/twitter-status/dist/twitter-status.min.js':
       'vendor/twitter-status/twitter-status.min.js',
     'node_modules/twitter-status/dist/twitter-status.min.js.map':

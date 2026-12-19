@@ -34,3 +34,11 @@ pre code[class*='language-'] {
 .token.url {
   background: none;
 }
+
+summary.btn {
+  list-style: none;
+}
+
+summary.btn::-webkit-details-marker {
+  display: none;
+}

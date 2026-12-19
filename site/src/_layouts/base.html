@@ -57,8 +57,6 @@ description: The most popular PHP library for use with the Twitter OAuth REST AP
         <button
           type="button"
           class="navbar-toggler"
-          data-bs-toggle="collapse"
-          data-bs-target="#navbar"
           aria-expanded="false"
           aria-controls="navbar"
           aria-label="Toggle navigation"
@@ -126,7 +124,18 @@ description: The most popular PHP library for use with the Twitter OAuth REST AP
       </div>
     </footer>
 
-    <script src="/vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
+    <script>
+      document
+        .querySelector('.navbar-toggler')
+        .addEventListener('click', (event) => {
+          const toggler = event.currentTarget;
+          const expanded = toggler.getAttribute('aria-expanded') !== 'true';
+          toggler.setAttribute('aria-expanded', expanded);
+          document
+            .getElementById(toggler.getAttribute('aria-controls'))
+            .classList.toggle('show', expanded);
+        });
+    </script>
     {% if webComponents %}
     <script src="/vendor/twitter-status/twitter-status.min.js" defer></script>
     <script src="/vendor/twitter-user/twitter-user.min.js" defer></script>
