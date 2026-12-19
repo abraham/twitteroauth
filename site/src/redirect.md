@@ -47,7 +47,7 @@ $request_token = $connection->oauth('oauth/request_token', ['oauth_callback' => 
 
 ## Sessions
 
-This demo site uses basic PHP sessions but you can use whatever session/storage implementation you want.
+This example uses basic PHP sessions but you can use whatever session/storage implementation you want.
 
 ```php
 $_SESSION['oauth_token'] = $request_token['oauth_token'];
