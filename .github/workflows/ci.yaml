@@ -15,7 +15,7 @@ jobs:
       - uses: actions/setup-node@v7.2.0
         with:
           node-version-file: package.json
-      - uses: shivammathur/setup-php@2.40.0
+      - uses: shivammathur/setup-php@2.41.0
         with:
           php-version: '8.5'
       - run: gh extension install github/gh-actions-lock --pin v0.5.1
@@ -35,7 +35,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
-      - uses: shivammathur/setup-php@2.40.0
+      - uses: shivammathur/setup-php@2.41.0
         with:
           php-version: ${{ matrix.php-versions }}
       - run: composer validate --no-interaction --strict
