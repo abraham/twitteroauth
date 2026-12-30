@@ -750,12 +750,9 @@ class TwitterOAuth extends Config
             }
         }
 
-        // Add query string for GET, PUT, DELETE requests
-        if (
-            in_array($method, ['GET', 'PUT', 'DELETE']) &&
-            !($method === 'DELETE' && $jsonPayload) &&
-            !empty($postfields)
-        ) {
+        // Parameters sent in the body must not be repeated in the URL, the
+        // OAuth signature would no longer match the request.
+        if (!$hasBody && !empty($postfields)) {
             $url .= '?' . Util::buildHttpQuery($postfields);
         }
 
